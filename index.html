@@ -43,9 +43,10 @@
     </script>
 
     <style>
-        /* Base Styling & Custom Scrollbars */
+        /* Base Styling & Talon IT Signature Atmospheric Gradient */
         body {
-            background-color: #F8F7F2;
+            background: radial-gradient(circle at 12% 10%, #FFFFFF 0%, #F8F7F2 36%, #EAE5DC 74%, #DDD6C9 100%);
+            background-attachment: fixed;
             color: #1C2226;
             overflow-x: hidden;
             -webkit-font-smoothing: antialiased;
@@ -56,32 +57,102 @@
             color: #FFFFFF;
         }
 
-        /* Glassmorphism Navigation & Cards */
+        /* Ultra-Realistic Frosted Glass Architecture */
         .nav-backdrop {
-            background: rgba(248, 247, 242, 0.88);
-            backdrop-filter: blur(16px);
-            -webkit-backdrop-filter: blur(16px);
+            background: linear-gradient(180deg, rgba(255, 255, 255, 0.72) 0%, rgba(248, 247, 242, 0.56) 100%);
+            backdrop-filter: blur(24px) saturate(160%);
+            -webkit-backdrop-filter: blur(24px) saturate(160%);
+            border-bottom: 1px solid rgba(255, 255, 255, 0.75);
+            box-shadow: 0 10px 30px -10px rgba(28, 34, 38, 0.06);
         }
 
-        .glass-project-card {
-            background: rgba(255, 255, 255, 0.72);
-            backdrop-filter: blur(14px);
-            -webkit-backdrop-filter: blur(14px);
-            border: 1px solid rgba(232, 229, 222, 0.9);
-            transition: all 0.45s cubic-bezier(0.16, 1, 0.3, 1);
+        /* Project Showcase Folder Cards (Inspired by Reference Glass Panel) */
+        .glass-folder-card {
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.68) 0%, rgba(248, 247, 242, 0.42) 55%, rgba(182, 170, 152, 0.14) 100%);
+            backdrop-filter: blur(26px) saturate(155%);
+            -webkit-backdrop-filter: blur(26px) saturate(155%);
+            border: 1px solid rgba(255, 255, 255, 0.85);
+            box-shadow:
+                0 24px 50px -14px rgba(28, 34, 38, 0.10),
+                0 4px 16px -2px rgba(70, 83, 92, 0.05),
+                inset 0 1px 1px rgba(255, 255, 255, 0.95),
+                inset 0 -1px 1px rgba(182, 170, 152, 0.22);
+            transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
         }
 
-        .glass-project-card:hover {
-            transform: translateY(-6px);
-            background: rgba(255, 255, 255, 0.95);
-            box-shadow: 0 24px 48px -16px rgba(28, 34, 38, 0.12);
-            border-color: #B6AA98;
+        .glass-folder-card:hover {
+            transform: translateY(-8px) scale(1.005);
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.84) 0%, rgba(248, 247, 242, 0.58) 55%, rgba(182, 170, 152, 0.22) 100%);
+            border-color: rgba(255, 255, 255, 1);
+            box-shadow:
+                0 34px 68px -16px rgba(28, 34, 38, 0.16),
+                0 8px 24px -4px rgba(182, 170, 152, 0.22),
+                inset 0 1px 2px rgba(255, 255, 255, 1);
         }
 
-        .editorial-badge {
-            font-family: 'Space Grotesk', sans-serif;
-            letter-spacing: 0.15em;
-            text-transform: uppercase;
+        /* Recessed Inner Viewport Well inside Cards */
+        .glass-viewport-well {
+            background: linear-gradient(160deg, rgba(28, 34, 38, 0.06) 0%, rgba(70, 83, 92, 0.10) 100%);
+            box-shadow:
+                inset 0 2px 8px rgba(28, 34, 38, 0.08),
+                0 1px 0 rgba(255, 255, 255, 0.85);
+            border: 1px solid rgba(255, 255, 255, 0.65);
+        }
+
+        /* Immersive Modal Glass Shell (Reference-Inspired Floating Pane) */
+        .glass-modal-shell {
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.52) 0%, rgba(248, 247, 242, 0.34) 48%, rgba(70, 83, 92, 0.24) 100%);
+            backdrop-filter: blur(36px) saturate(175%);
+            -webkit-backdrop-filter: blur(36px) saturate(175%);
+            border: 1.5px solid rgba(255, 255, 255, 0.65);
+            box-shadow:
+                0 40px 90px -15px rgba(16, 20, 23, 0.55),
+                0 0 1px 1px rgba(255, 255, 255, 0.35),
+                inset 0 1.5px 1px rgba(255, 255, 255, 0.85),
+                inset 0 -1.5px 2px rgba(28, 34, 38, 0.25);
+        }
+
+        /* Pill Navigation Bar inside Viewing Window (Matching Reference Top Pill) */
+        .glass-pill-bar {
+            background: rgba(28, 34, 38, 0.38);
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+            border: 1px solid rgba(255, 255, 255, 0.28);
+            box-shadow:
+                inset 0 1px 0 rgba(255, 255, 255, 0.25),
+                0 8px 24px -6px rgba(28, 34, 38, 0.22);
+        }
+
+        .glass-pill-chip {
+            background: rgba(255, 255, 255, 0.88);
+            color: #1C2226;
+            box-shadow: 0 4px 12px rgba(28, 34, 38, 0.14);
+        }
+
+        /* Vertical & Horizontal Glass Thumbnail Rail */
+        .glass-rail-dock {
+            background: rgba(255, 255, 255, 0.24);
+            backdrop-filter: blur(22px);
+            -webkit-backdrop-filter: blur(22px);
+            border: 1px solid rgba(255, 255, 255, 0.45);
+            box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.5);
+        }
+
+        /* Specular Glass Control Buttons */
+        .glass-control-btn {
+            background: linear-gradient(145deg, rgba(255, 255, 255, 0.65), rgba(248, 247, 242, 0.35));
+            backdrop-filter: blur(18px);
+            -webkit-backdrop-filter: blur(18px);
+            border: 1px solid rgba(255, 255, 255, 0.75);
+            box-shadow:
+                0 8px 20px -4px rgba(28, 34, 38, 0.18),
+                inset 0 1px 0 rgba(255, 255, 255, 0.9);
+            transition: all 0.28s cubic-bezier(0.16, 1, 0.3, 1);
+        }
+
+        .glass-control-btn:hover {
+            background: rgba(255, 255, 255, 0.92);
+            transform: scale(1.06);
         }
 
         /* Scroll-Triggered Reveal Animations */
@@ -104,14 +175,14 @@
             background: #F8F7F2;
         }
         ::-webkit-scrollbar-thumb {
-            background: #D8DADF;
+            background: #B6AA98;
             border-radius: 4px;
         }
         ::-webkit-scrollbar-thumb:hover {
-            background: #B6AA98;
+            background: #46535C;
         }
 
-        /* Hide scrollbars inside horizontal strip while maintaining scroll */
+        /* Hide scrollbars inside thumbnail strip while maintaining scroll */
         .no-scrollbar::-webkit-scrollbar {
             display: none;
         }
@@ -121,20 +192,26 @@
         }
     </style>
 </head>
-<body class="relative">
+<body class="relative min-h-screen">
 
-<!-- Subtle Ambient Background Gradients -->
+<!-- Ambient Multi-Layered Talon IT Lighting Orbs (Refracted through the Glass Cards) -->
 <div class="fixed inset-0 pointer-events-none -z-10 overflow-hidden">
-    <div class="absolute -top-40 -right-40 w-[500px] h-[500px] rounded-full bg-brand-taupe/10 blur-3xl"></div>
-    <div class="absolute top-1/2 -left-40 w-[450px] h-[450px] rounded-full bg-brand-slate/5 blur-3xl"></div>
+    <!-- Top Right Warm Taupe Glow -->
+    <div class="absolute -top-32 right-[5%] w-[620px] h-[620px] rounded-full bg-[#B6AA98]/30 blur-[120px]"></div>
+    <!-- Center Left Deep Slate Architectural Glow -->
+    <div class="absolute top-[28%] -left-36 w-[580px] h-[580px] rounded-full bg-[#46535C]/20 blur-[130px]"></div>
+    <!-- Bottom Right Ivory / Taupe Depth Sphere -->
+    <div class="absolute bottom-[-10%] right-[18%] w-[540px] h-[540px] rounded-full bg-[#B6AA98]/25 blur-[110px]"></div>
+    <!-- Subtle Architectural Grid Overlay -->
+    <div class="absolute inset-0 opacity-[0.03]" style="background-image: linear-gradient(#1C2226 1px, transparent 1px), linear-gradient(90deg, #1C2226 1px, transparent 1px); background-size: 64px 64px;"></div>
 </div>
 
-<!-- Sticky Minimalist Brand Header (Projects Only) -->
-<header class="fixed top-0 left-0 w-full z-[90] nav-backdrop border-b border-brand-stone/60 transition-all duration-300">
+<!-- Sticky Frosted Glass Brand Header -->
+<header class="fixed top-0 left-0 w-full z-[90] nav-backdrop transition-all duration-300">
     <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between gap-4">
         <!-- Brand Logo & Identity -->
         <a href="https://talonitsolutions.co.za/" class="flex items-center space-x-3 group shrink-0">
-            <div class="w-10 h-10 bg-brand-dark text-brand-ivory rounded-xl flex items-center justify-center font-display font-bold text-xl shadow-md group-hover:bg-brand-taupe transition-colors duration-300">
+            <div class="w-10 h-10 bg-brand-dark text-brand-ivory rounded-xl flex items-center justify-center font-display font-bold text-xl shadow-md group-hover:bg-brand-taupe group-hover:text-brand-dark transition-colors duration-300">
                 <svg class="w-6 h-6 fill-current" viewBox="0 0 24 24">
                     <path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"></path>
                 </svg>
@@ -146,7 +223,7 @@
         </a>
 
         <!-- Single Client-Friendly Return Button -->
-        <a href="https://talonitsolutions.co.za/" class="inline-flex items-center gap-2.5 px-4 sm:px-5 py-2.5 rounded-xl bg-brand-dark text-brand-ivory text-xs sm:text-sm font-semibold tracking-wide hover:bg-brand-taupe hover:text-brand-dark transition-all duration-300 shadow-md group">
+        <a href="https://talonitsolutions.co.za/" class="inline-flex items-center gap-2.5 px-4 sm:px-5 py-2.5 rounded-full bg-brand-dark text-brand-ivory text-xs sm:text-sm font-semibold tracking-wide hover:bg-brand-taupe hover:text-brand-dark transition-all duration-300 shadow-lg group">
             <svg class="w-4 h-4 stroke-current fill-none transition-transform duration-300 group-hover:-translate-x-1" viewBox="0 0 24 24" stroke-width="2.2">
                 <path stroke-linecap="round" stroke-linejoin="round" d="M19 12H5m0 0l7 7m-7-7l7-7"/>
             </svg>
@@ -157,11 +234,11 @@
 
 <main id="top" class="pt-20">
     <!-- PROJECTS GALLERY HEADER SECTION -->
-    <section class="py-16 sm:py-20 border-b border-brand-stone/60">
+    <section class="py-16 sm:py-20 border-b border-white/60">
         <div class="max-w-7xl mx-auto px-6">
             <div class="max-w-3xl reveal">
-                <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-brand-white border border-brand-stone text-xs font-semibold text-brand-slate uppercase tracking-widest shadow-sm mb-5">
-                    <span class="w-2 h-2 rounded-full bg-brand-taupe"></span>
+                <div class="inline-flex items-center space-x-2.5 px-4 py-1.5 rounded-full bg-white/65 backdrop-blur-md border border-white/80 text-xs font-semibold text-brand-slate uppercase tracking-widest shadow-sm mb-5">
+                    <span class="w-2 h-2 rounded-full bg-brand-taupe animate-pulse"></span>
                     <span>Talon IT Solutions • Engineering Portfolio</span>
                 </div>
 
@@ -170,37 +247,38 @@
                 </h1>
 
                 <p class="text-brand-slate mt-5 text-base sm:text-lg leading-relaxed max-w-2xl">
-                    A dedicated visual showcase of software architecture, web platforms, and digital infrastructure engineered by <strong class="text-brand-dark font-semibold">Ntsako Maluleke</strong> and Talon IT Solutions. Click any project card to inspect up to 10 high-resolution views.
+                    A dedicated visual showcase of software architecture, web platforms, and digital infrastructure engineered by <strong class="text-brand-dark font-semibold">Ntsako Maluleke</strong> and Talon IT Solutions. Click any glass project folder to launch the interactive viewing window.
                 </p>
             </div>
         </div>
     </section>
 
-    <!-- 30-SLOT PROJECT GALLERY GRID -->
+    <!-- PROJECT FOLDER SHOWCASE GRID -->
     <section class="py-16 sm:py-24">
         <div class="max-w-7xl mx-auto px-6">
             <!-- Section Meta Bar -->
             <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-12 reveal">
-                <div class="flex items-center space-x-3">
+                <div class="inline-flex items-center space-x-3 px-4 py-2 rounded-full bg-white/55 backdrop-blur-md border border-white/80 shadow-sm">
                     <span class="text-xs font-mono font-bold text-brand-dark">PORTFOLIO ARCHIVE</span>
-                    <span class="h-4 w-px bg-brand-stone"></span>
-                    <span class="text-xs font-medium text-brand-slate">Click a project card to launch interactive 10-slide gallery</span>
+                    <span class="h-3.5 w-px bg-brand-taupe/50"></span>
+                    <span class="text-xs font-medium text-brand-slate">Click a folder card to inspect high-res views</span>
                 </div>
-                <div class="text-xs font-mono text-brand-slate">
-                    STATUS: <span class="text-brand-dark font-semibold">READY FOR DEPLOYMENT</span>
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-white/55 backdrop-blur-md border border-white/80 text-xs font-mono text-brand-slate shadow-sm">
+                    <span class="w-2 h-2 rounded-full bg-emerald-600"></span>
+                    <span>STATUS: <strong class="text-brand-dark font-semibold">PRODUCTION ARCHIVE</strong></span>
                 </div>
             </div>
 
-            <!-- Dynamic Grid Container for the 30 Project Placeholders -->
-            <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Cards are cleanly rendered from the PROJECTS_DATA array below -->
+            <!-- Dynamic Grid Container -->
+            <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 xl:grid-cols-2 gap-10">
+                <!-- Glass Folder Cards rendered from PROJECTS_DATA -->
             </div>
         </div>
     </section>
 </main>
 
-<!-- MINIMAL BRAND FOOTER -->
-<footer class="bg-brand-dark text-brand-ivory py-12 border-t border-brand-slate">
+<!-- FROSTED GLASS BRAND FOOTER -->
+<footer class="bg-brand-dark/95 backdrop-blur-xl text-brand-ivory py-12 border-t border-white/10">
     <div class="max-w-7xl mx-auto px-6 flex flex-col sm:flex-row justify-between items-center gap-6 text-xs text-brand-silver">
         <div class="flex items-center space-x-3">
             <div class="w-7 h-7 bg-brand-ivory text-brand-dark rounded-lg flex items-center justify-center font-display font-bold text-xs">
@@ -217,66 +295,99 @@
 </footer>
 
 <!-- =========================================================================
-     INTERACTIVE 10-IMAGE PROJECT GALLERY LIGHTBOX MODAL
+     ULTRA-REALISTIC IMMERSIVE GLASSMORPHISM VIEWING WINDOW (LIGHTBOX MODAL)
      ========================================================================= -->
-<div id="project-modal" class="fixed inset-0 z-[150] hidden items-center justify-center p-4 sm:p-6 md:p-10" role="dialog" aria-modal="true">
-    <!-- Backdrop -->
-    <div onclick="closeProjectModal()" class="fixed inset-0 bg-brand-dark/85 backdrop-blur-md transition-opacity"></div>
+<div id="project-modal" class="fixed inset-0 z-[150] hidden items-center justify-center p-3 sm:p-6 md:p-10" role="dialog" aria-modal="true">
+    <!-- Deep Atmospheric Backdrop with Talon IT Ambient Light Orbs -->
+    <div onclick="closeProjectModal()" class="fixed inset-0 bg-[#14191C]/75 backdrop-blur-2xl transition-opacity">
+        <div class="absolute top-1/4 left-1/4 w-[480px] h-[480px] rounded-full bg-[#B6AA98]/30 blur-[140px] pointer-events-none"></div>
+        <div class="absolute bottom-1/4 right-1/4 w-[520px] h-[520px] rounded-full bg-[#46535C]/35 blur-[150px] pointer-events-none"></div>
+    </div>
 
-    <!-- Modal Content Container -->
-    <div class="relative z-10 w-full max-w-6xl bg-brand-ivory rounded-3xl border border-brand-stone shadow-2xl overflow-hidden flex flex-col max-h-[92vh]">
+    <!-- Floating Frosted Glass Viewing Window -->
+    <div class="glass-modal-shell relative z-10 w-full max-w-6xl rounded-[32px] overflow-hidden flex flex-col max-h-[92vh] transition-all duration-500">
         
-        <!-- Modal Top Header -->
-        <div class="px-6 py-4 bg-brand-white border-b border-brand-stone flex items-center justify-between">
+        <!-- Top Glass Navigation Bar (Inspired by Reference Pill Header) -->
+        <div class="px-5 sm:px-8 py-4 sm:py-5 flex flex-wrap items-center justify-between gap-4 border-b border-white/35">
+            <!-- Left Brand & Folder Badge -->
             <div class="flex items-center space-x-3">
-                <span id="modal-project-index" class="px-2.5 py-1 rounded-lg bg-brand-dark text-brand-ivory font-mono text-xs font-bold">01</span>
+                <span id="modal-project-index" class="px-3 py-1.5 rounded-full bg-brand-dark/85 text-brand-ivory font-mono text-xs font-bold shadow-sm border border-white/20">01</span>
                 <div>
-                    <h2 id="modal-project-title" class="font-display font-bold text-lg sm:text-xl text-brand-dark leading-tight">Project Title</h2>
-                    <p id="modal-project-subtitle" class="text-[11px] font-mono text-brand-slate uppercase tracking-wider">Gallery Showcase • 10 Image Slots</p>
+                    <h2 id="modal-project-title" class="font-display font-bold text-base sm:text-xl text-brand-dark drop-shadow-sm leading-tight">Project Title</h2>
+                    <p id="modal-project-subtitle" class="text-[10px] sm:text-[11px] font-mono text-brand-dark/75 uppercase tracking-wider">Custom Infrastructure</p>
                 </div>
             </div>
 
-            <div class="flex items-center space-x-3">
-                <span id="modal-slide-counter" class="hidden sm:inline-block font-mono text-xs font-bold text-brand-slate bg-brand-ivory px-3 py-1.5 rounded-lg border border-brand-stone">
-                    IMAGE 1 / 10
+            <!-- Center Floating Glass Pill Indicator (Inspired by Reference Top Pill Bar) -->
+            <div class="hidden lg:flex items-center space-x-1.5 p-1.5 rounded-full glass-pill-bar">
+                <span class="px-4 py-1 rounded-full glass-pill-chip text-xs font-display font-bold tracking-wide">
+                    Live Preview
                 </span>
-                <button onclick="toggleZoom()" id="zoom-btn" class="p-2.5 rounded-xl bg-brand-ivory border border-brand-stone text-brand-dark hover:border-brand-taupe transition-colors" title="Toggle Image Zoom">
+                <span id="modal-slide-counter" class="px-4 py-1 text-xs font-mono font-semibold text-white/95">
+                    Slide 01 / 03
+                </span>
+                <span class="px-3 py-1 text-[11px] font-mono text-white/75">
+                    Talon IT Showcase
+                </span>
+            </div>
+
+            <!-- Right Specular Glass Window Controls -->
+            <div class="flex items-center space-x-2.5">
+                <span id="modal-slide-counter-mobile" class="lg:hidden font-mono text-[11px] font-bold text-brand-dark bg-white/75 px-3 py-1.5 rounded-full border border-white">
+                    01 / 03
+                </span>
+                <button onclick="toggleZoom()" id="zoom-btn" class="glass-control-btn px-3.5 py-2 rounded-full text-brand-dark flex items-center gap-1.5 text-xs font-semibold" title="Toggle Full-Scale Zoom">
                     <svg class="w-4 h-4 stroke-current fill-none" viewBox="0 0 24 24" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+                    <span class="hidden sm:inline">Zoom</span>
                 </button>
-                <button onclick="closeProjectModal()" class="p-2.5 rounded-xl bg-brand-dark text-brand-ivory hover:bg-brand-slate transition-colors" aria-label="Close Gallery">
-                    <svg class="w-4 h-4 stroke-current fill-none" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
+                <button onclick="closeProjectModal()" class="px-4 py-2 rounded-full bg-brand-dark text-brand-ivory hover:bg-brand-slate transition-all flex items-center gap-1.5 text-xs font-semibold shadow-lg border border-white/15" aria-label="Close Gallery">
+                    <span>Close</span>
+                    <svg class="w-4 h-4 stroke-current fill-none" viewBox="0 0 24 24" stroke-width="2.2"><path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12"/></svg>
                 </button>
             </div>
         </div>
 
-        <!-- Main Stage (Active Image Display + Prev/Next Controls) -->
-        <div class="relative flex-grow bg-brand-dark/95 flex items-center justify-center overflow-hidden min-h-[320px] sm:min-h-[440px]">
+        <!-- Main Showcase Stage + Right Vertical Glass Thumbnail Rail (Matching Reference Layout) -->
+        <div class="relative flex-grow flex flex-col md:flex-row items-stretch overflow-hidden min-h-[380px] sm:min-h-[500px]">
             
-            <!-- Previous Slide Button -->
-            <button onclick="changeSlide(-1)" class="absolute left-4 z-20 p-3 rounded-full bg-brand-white/15 hover:bg-brand-white/30 backdrop-blur-md text-brand-white border border-brand-white/20 transition-all focus:outline-none" aria-label="Previous Image">
-                <svg class="w-5 h-5 stroke-current fill-none" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
-            </button>
+            <!-- Left/Center Main Image Display Canvas -->
+            <div class="relative flex-grow flex items-center justify-center p-5 sm:p-10 overflow-hidden">
+                <!-- Previous Slide Glass Orb Button -->
+                <button onclick="changeSlide(-1)" class="glass-control-btn absolute left-4 sm:left-6 z-20 p-3.5 rounded-full text-brand-dark focus:outline-none" aria-label="Previous Image">
+                    <svg class="w-5 h-5 stroke-current fill-none" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M15 19l-7-7 7-7"/></svg>
+                </button>
 
-            <!-- Active Image / Placeholder Display Container -->
-            <div id="modal-stage-container" class="w-full h-full flex items-center justify-center p-6 sm:p-10 overflow-auto">
-                <!-- Populated dynamically via JS -->
+                <!-- Active Screenshot Frame -->
+                <div id="modal-stage-container" class="w-full h-full flex items-center justify-center overflow-auto">
+                    <!-- Populated dynamically via JS -->
+                </div>
+
+                <!-- Next Slide Glass Orb Button -->
+                <button onclick="changeSlide(1)" class="glass-control-btn absolute right-4 sm:right-6 z-20 p-3.5 rounded-full text-brand-dark focus:outline-none" aria-label="Next Image">
+                    <svg class="w-5 h-5 stroke-current fill-none" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
+                </button>
             </div>
 
-            <!-- Next Slide Button -->
-            <button onclick="changeSlide(1)" class="absolute right-4 z-20 p-3 rounded-full bg-brand-white/15 hover:bg-brand-white/30 backdrop-blur-md text-brand-white border border-brand-white/20 transition-all focus:outline-none" aria-label="Next Image">
-                <svg class="w-5 h-5 stroke-current fill-none" viewBox="0 0 24 24" stroke-width="2.5"><path stroke-linecap="round" stroke-linejoin="round" d="M9 5l7 7-7 7"/></svg>
-            </button>
+            <!-- Right Vertical Glass Thumbnail Dock (Desktop) / Bottom Strip (Mobile) -->
+            <div class="md:w-32 shrink-0 p-3 sm:p-4 flex md:flex-col items-center justify-between gap-3 border-t md:border-t-0 md:border-l border-white/35 bg-white/15 backdrop-blur-xl">
+                <span class="hidden md:block text-[9px] font-mono font-bold uppercase tracking-widest text-brand-dark/75 text-center">
+                    Project Views
+                </span>
+                
+                <div id="modal-thumbnails" class="flex md:flex-col items-center gap-2.5 overflow-x-auto md:overflow-y-auto no-scrollbar py-1 px-1 w-full justify-start md:justify-center">
+                    <!-- Thumbnails rendered dynamically -->
+                </div>
+
+                <span class="hidden md:block text-[9px] font-mono text-brand-dark/65 text-center">
+                    ↑ ↓ / ← →
+                </span>
+            </div>
         </div>
 
-        <!-- Bottom Filmstrip Thumbnail Scroller (All 10 Image Slots) -->
-        <div class="bg-brand-white border-t border-brand-stone p-4">
-            <div class="flex items-center justify-between mb-2 px-1">
-                <span class="text-[10px] font-mono font-bold uppercase tracking-widest text-brand-slate">Project Image Reel (10 Slots)</span>
-                <span class="text-[10px] font-mono text-brand-grey">Use ← → arrow keys or click thumbnails to scroll</span>
-            </div>
-            <div id="modal-thumbnails" class="flex items-center space-x-3 overflow-x-auto no-scrollbar py-1">
-                <!-- 10 Thumbnail slots rendered dynamically -->
-            </div>
+        <!-- Subtle Bottom Glass Status Bar -->
+        <div class="px-6 py-3 bg-white/25 border-t border-white/35 flex items-center justify-between text-[11px] font-mono text-brand-dark/80">
+            <span>© 2026 Talon IT Solutions • High-Resolution Client Display</span>
+            <span class="hidden sm:inline">Click screenshot to toggle zoom • Press ESC to exit</span>
         </div>
     </div>
 </div>
@@ -293,19 +404,20 @@
             category: "E-Commerce Platform",
             coverImage: "1.png",
             images: [
-                "2.png", // Image 01
-                "3.png", // Image 02
-                "4.png", // Image 03
+                "1.png",
+                "2.png",
+                "3.png",
+                "4.png"
             ]
         },
         // --- PROJECT 02 ---
         {
             id: 2,
-            title: "Caledon Code Contact Design",
+            title: "CaledonCode Contact Design",
             category: "Web Application",
             coverImage: "5.png",
             images: [
-                "5.png", // Image 01
+                "5.png"
             ]
         },
         // --- PROJECT 03 ---
@@ -315,8 +427,9 @@
             category: "Custom Infrastructure",
             coverImage: "6.png",
             images: [
-                "7.png", // Image 01
-                "8.png", // Image 02
+                "6.png",
+                "7.png",
+                "8.png"
             ]
         },
         // --- PROJECT 04 ---
@@ -326,17 +439,18 @@
             category: "E-Commerce Platform",
             coverImage: "9.png",
             images: [
-                "10.png", // Image 01
-                "11.png", // Image 02
-                "12.png", // Image 03
-                "13.png", // Image 04
-                "14.png", // Image 05
+                "9.png",
+                "10.png",
+                "11.png",
+                "12.png",
+                "13.png",
+                "14.png"
             ]
-        },
+        }
     ];
 
     // =========================================================================
-    // GALLERY RENDERING & INTERACTIVE LIGHTBOX ENGINE
+    // GLASSMORPHISM GALLERY RENDERING & INTERACTIVE LIGHTBOX ENGINE
     // =========================================================================
     let activeProjectIndex = 0;
     let activeSlideIndex = 0;
@@ -348,6 +462,7 @@
     const modalTitleEl = document.getElementById('modal-project-title');
     const modalSubtitleEl = document.getElementById('modal-project-subtitle');
     const modalCounterEl = document.getElementById('modal-slide-counter');
+    const modalCounterMobileEl = document.getElementById('modal-slide-counter-mobile');
     const modalStageEl = document.getElementById('modal-stage-container');
     const modalThumbsEl = document.getElementById('modal-thumbnails');
 
@@ -355,73 +470,95 @@
         return num.toString().padStart(2, '0');
     }
 
+    // Helper: Get valid images for a project (falls back to coverImage if images array is empty)
+    function getProjectSlides(project) {
+        const valid = (project.images || []).filter(img => img && img.trim() !== "");
+        if (valid.length > 0) return valid;
+        if (project.coverImage && project.coverImage.trim() !== "") return [project.coverImage];
+        return [""];
+    }
+
+    // Render Ultra-Realistic Glass Folder Cards
     function renderProjectGrid() {
         gridEl.innerHTML = PROJECTS_DATA.map((project, idx) => {
             const formattedNum = padNum(project.id);
             const hasCover = project.coverImage && project.coverImage.trim() !== "";
-            const loadedImagesCount = project.images.filter(img => img && img.trim() !== "").length;
+            const slides = getProjectSlides(project);
+            const totalViews = slides.filter(s => s !== "").length;
 
             return `
-                <article onclick="openProjectModal(${idx})" class="glass-project-card rounded-3xl overflow-hidden cursor-pointer flex flex-col justify-between reveal group">
-                    <!-- Top Project Header Bar (Above Website Picture) -->
-                    <div class="px-6 pt-5 pb-3 flex items-center justify-between">
-                        <span class="font-mono text-xs font-bold text-brand-taupe tracking-widest">PROJECT // ${formattedNum}</span>
-                        <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 rounded-full bg-brand-ivory border border-brand-stone text-[10px] font-mono font-semibold text-brand-slate group-hover:border-brand-taupe transition-colors">
-                            <span>${loadedImagesCount > 0 ? loadedImagesCount + ' / 10 VIEWS' : '10 GALLERY SLOTS'}</span>
+                <article onclick="openProjectModal(${idx})" class="glass-folder-card rounded-[30px] p-5 sm:p-6 cursor-pointer flex flex-col justify-between reveal group relative overflow-hidden">
+                    <!-- Subtle Diagonal Glass Specular Reflection -->
+                    <div class="pointer-events-none absolute -top-24 -left-24 w-64 h-64 bg-white/40 rounded-full blur-2xl opacity-60 group-hover:opacity-90 transition-opacity duration-500"></div>
+
+                    <!-- Top Glass Folder Header Pill Bar -->
+                    <div class="flex items-center justify-between gap-3 mb-4 relative z-10">
+                        <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-white/75 backdrop-blur-md border border-white shadow-sm">
+                            <span class="w-2 h-2 rounded-full bg-brand-taupe"></span>
+                            <span class="font-mono text-[11px] font-bold text-brand-dark tracking-wider">FOLDER // ${formattedNum}</span>
+                        </div>
+                        <span class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-brand-dark/85 text-brand-ivory text-[10px] font-mono font-semibold tracking-wider shadow-sm">
+                            <span>${totalViews} ${totalViews === 1 ? 'SCREEN' : 'SCREENS'}</span>
                         </span>
                     </div>
 
-                    <!-- Primary Featured Website Thumbnail Container -->
-                    <div class="px-5">
-                        <div class="relative aspect-[16/10] w-full rounded-2xl overflow-hidden border border-brand-stone/80 bg-gradient-to-br from-brand-ivory via-brand-white to-brand-stone/60 flex items-center justify-center">
+                    <!-- Recessed Glass Viewport Container -->
+                    <div class="glass-viewport-well relative aspect-[16/10] w-full rounded-2xl overflow-hidden p-2 flex items-center justify-center">
+                        <div class="relative w-full h-full rounded-xl overflow-hidden bg-brand-ivory/80 flex items-center justify-center shadow-inner">
                             ${hasCover ? `
-                                <img src="${project.coverImage}" alt="${project.title}" class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
-                                <div class="hidden w-full h-full flex-col items-center justify-center p-6 text-center">
-                                    <span class="font-mono text-xs text-brand-slate">Image not found: ${project.coverImage}</span>
+                                <img src="${project.coverImage}" alt="${project.title}" class="w-full h-full object-cover transition-transform duration-700 ease-out group-hover:scale-[1.04]" onerror="this.style.display='none'; this.nextElementSibling.style.display='flex';">
+                                <div class="hidden w-full h-full flex-col items-center justify-center p-6 text-center bg-white/50 backdrop-blur-md">
+                                    <span class="font-mono text-xs text-brand-slate">Preview missing: ${project.coverImage}</span>
+                                </div>
+                                <!-- Frosted Hover Glass Overlay Badge -->
+                                <div class="absolute inset-0 bg-brand-dark/20 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-center justify-center backdrop-blur-[2px]">
+                                    <span class="px-5 py-2.5 rounded-full bg-white/90 text-brand-dark font-display font-bold text-xs tracking-wide shadow-xl border border-white flex items-center gap-2 transform translate-y-2 group-hover:translate-y-0 transition-transform duration-300">
+                                        <svg class="w-4 h-4 stroke-current fill-none" viewBox="0 0 24 24" stroke-width="2"><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/><path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/></svg>
+                                        <span>Launch Glass Viewer</span>
+                                    </span>
                                 </div>
                             ` : `
-                                <div class="w-full h-full p-4 flex flex-col justify-between relative">
-                                    <div class="absolute -right-6 -bottom-6 w-28 h-28 bg-brand-taupe/15 rounded-full blur-xl group-hover:scale-125 transition-transform duration-500"></div>
-                                    <div class="flex items-center justify-between border-b border-brand-stone/60 pb-2">
+                                <!-- Ultra-Clean Frosted Glass Placeholder -->
+                                <div class="w-full h-full p-5 flex flex-col justify-between relative bg-gradient-to-br from-white/70 via-brand-ivory/50 to-brand-taupe/20">
+                                    <div class="flex items-center justify-between border-b border-brand-dark/10 pb-2">
                                         <div class="flex items-center space-x-1.5">
-                                            <span class="w-2 h-2 rounded-full bg-brand-stone"></span>
-                                            <span class="w-2 h-2 rounded-full bg-brand-stone"></span>
-                                            <span class="w-2 h-2 rounded-full bg-brand-stone"></span>
+                                            <span class="w-2.5 h-2.5 rounded-full bg-brand-taupe/60"></span>
+                                            <span class="w-2.5 h-2.5 rounded-full bg-brand-slate/40"></span>
+                                            <span class="w-2.5 h-2.5 rounded-full bg-brand-dark/25"></span>
                                         </div>
-                                        <span class="font-mono text-[9px] text-brand-grey uppercase">PREVIEW SLOT ${formattedNum}</span>
+                                        <span class="font-mono text-[10px] text-brand-slate font-semibold">TALON VIEWPORT ${formattedNum}</span>
                                     </div>
                                     <div class="my-auto flex flex-col items-center justify-center text-center">
-                                        <div class="w-11 h-11 rounded-2xl bg-brand-white/90 border border-brand-stone shadow-sm flex items-center justify-center text-brand-slate group-hover:bg-brand-dark group-hover:text-brand-ivory transition-colors duration-300 mb-2">
+                                        <div class="w-12 h-12 rounded-2xl bg-white/85 border border-white shadow-md flex items-center justify-center text-brand-dark group-hover:bg-brand-dark group-hover:text-brand-ivory transition-colors duration-300 mb-2.5">
                                             <svg class="w-5 h-5 stroke-current fill-none" viewBox="0 0 24 24" stroke-width="1.8">
                                                 <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
                                                 <circle cx="8.5" cy="8.5" r="1.5"/>
                                                 <polyline points="21 15 16 10 5 21"/>
                                             </svg>
                                         </div>
-                                        <span class="font-display font-semibold text-xs text-brand-dark">Main Website Screenshot</span>
-                                        <span class="text-[10px] font-mono text-brand-grey mt-0.5">Click to inspect 10 project slides</span>
+                                        <span class="font-display font-bold text-sm text-brand-dark">Interactive Project Folder</span>
+                                        <span class="text-[11px] font-mono text-brand-slate mt-0.5">Click to open glass showcase</span>
                                     </div>
-                                    <div class="flex justify-between items-center text-[9px] font-mono text-brand-grey pt-1">
-                                        <span>TALON IT ARCHIVE</span>
-                                        <span class="group-hover:text-brand-dark transition-colors">EXPAND →</span>
+                                    <div class="flex justify-between items-center text-[10px] font-mono text-brand-slate pt-1">
+                                        <span>TALON IT SOLUTIONS</span>
+                                        <span class="font-bold text-brand-dark">OPEN →</span>
                                     </div>
                                 </div>
                             `}
                         </div>
                     </div>
 
-                    <!-- Project Title Banner Underneath Website Picture -->
-                    <div class="px-6 pt-4 pb-6 flex items-center justify-between gap-4">
+                    <!-- Bottom Glass Metadata Plate -->
+                    <div class="mt-5 pt-4 border-t border-white/60 flex items-center justify-between gap-4 relative z-10">
                         <div>
-                            <h3 class="font-display font-bold text-lg text-brand-dark group-hover:text-brand-slate transition-colors leading-snug">
+                            <h3 class="font-display font-bold text-xl text-brand-dark group-hover:text-brand-slate transition-colors leading-snug">
                                 ${project.title}
                             </h3>
-                            <span class="text-[11px] font-medium text-brand-grey">${project.category}</span>
+                            <span class="inline-block mt-0.5 text-xs font-medium text-brand-slate">${project.category}</span>
                         </div>
-                        <div class="w-9 h-9 rounded-full bg-brand-ivory border border-brand-stone flex items-center justify-center text-brand-dark group-hover:bg-brand-dark group-hover:text-brand-ivory transition-all shrink-0">
-                            <svg class="w-4 h-4 stroke-current fill-none" viewBox="0 0 24 24" stroke-width="2">
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/>
-                                <path stroke-linecap="round" stroke-linejoin="round" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"/>
+                        <div class="w-10 h-10 rounded-full bg-white/80 border border-white shadow-sm flex items-center justify-center text-brand-dark group-hover:bg-brand-dark group-hover:text-brand-ivory transition-all shrink-0">
+                            <svg class="w-4 h-4 stroke-current fill-none" viewBox="0 0 24 24" stroke-width="2.2">
+                                <path stroke-linecap="round" stroke-linejoin="round" d="M7 17L17 7M17 7H7M17 7v10"/>
                             </svg>
                         </div>
                     </div>
@@ -430,6 +567,7 @@
         }).join('');
     }
 
+    // Open Immersive Viewing Window
     function openProjectModal(projectIdx) {
         activeProjectIndex = projectIdx;
         activeSlideIndex = 0;
@@ -438,7 +576,7 @@
         const project = PROJECTS_DATA[activeProjectIndex];
         modalIndexEl.innerText = padNum(project.id);
         modalTitleEl.innerText = project.title;
-        modalSubtitleEl.innerText = `${project.category} • Interactive 10-Slide Gallery`;
+        modalSubtitleEl.innerText = `${project.category} • Talon IT Showcase`;
 
         modalEl.classList.remove('hidden');
         modalEl.classList.add('flex');
@@ -448,6 +586,7 @@
         renderModalThumbnails();
     }
 
+    // Close Modal
     function closeProjectModal() {
         modalEl.classList.add('hidden');
         modalEl.classList.remove('flex');
@@ -455,13 +594,16 @@
         isZoomed = false;
     }
 
+    // Navigate Slides Dynamically Based on Actual Project Slides
     function changeSlide(direction) {
-        activeSlideIndex = (activeSlideIndex + direction + 10) % 10;
+        const slides = getProjectSlides(PROJECTS_DATA[activeProjectIndex]);
+        activeSlideIndex = (activeSlideIndex + direction + slides.length) % slides.length;
         isZoomed = false;
         renderModalStage();
         renderModalThumbnails();
     }
 
+    // Jump to Specific Slide
     function selectSlide(slideIdx) {
         activeSlideIndex = slideIdx;
         isZoomed = false;
@@ -469,64 +611,72 @@
         renderModalThumbnails();
     }
 
+    // Toggle Lightbox Zoom
     function toggleZoom() {
         isZoomed = !isZoomed;
         renderModalStage();
     }
 
+    // Render Main Stage Image inside Frosted Frame
     function renderModalStage() {
         const project = PROJECTS_DATA[activeProjectIndex];
-        const imgSrc = project.images[activeSlideIndex];
+        const slides = getProjectSlides(project);
+        const imgSrc = slides[activeSlideIndex];
         const slideNum = padNum(activeSlideIndex + 1);
+        const totalNum = padNum(slides.length);
 
-        modalCounterEl.innerText = `IMAGE ${activeSlideIndex + 1} / 10`;
+        modalCounterEl.innerText = `Slide ${slideNum} / ${totalNum}`;
+        modalCounterMobileEl.innerText = `${slideNum} / ${totalNum}`;
 
         if (imgSrc && imgSrc.trim() !== "") {
             modalStageEl.innerHTML = `
-                <img src="${imgSrc}" alt="${project.title} — View ${slideNum}" 
-                     onclick="toggleZoom()"
-                     class="${isZoomed ? 'max-w-none scale-125 cursor-zoom-out' : 'max-h-[62vh] max-w-full object-contain cursor-zoom-in'} rounded-2xl shadow-2xl border border-brand-white/15 transition-all duration-300">
+                <div class="relative p-2 sm:p-3 rounded-2xl bg-white/35 backdrop-blur-xl border border-white/70 shadow-2xl transition-all duration-300">
+                    <img src="${imgSrc}" alt="${project.title} — View ${slideNum}" 
+                         onclick="toggleZoom()"
+                         class="${isZoomed ? 'max-w-none scale-125 cursor-zoom-out' : 'max-h-[60vh] max-w-full object-contain cursor-zoom-in'} rounded-xl shadow-lg transition-all duration-300">
+                </div>
             `;
         } else {
             modalStageEl.innerHTML = `
-                <div class="w-full max-w-2xl aspect-[16/10] rounded-2xl bg-brand-white/5 border border-brand-white/15 backdrop-blur-md p-8 flex flex-col items-center justify-center text-center text-brand-ivory">
-                    <div class="w-16 h-16 rounded-2xl bg-brand-white/10 border border-brand-white/15 flex items-center justify-center text-brand-taupe mb-4">
+                <div class="w-full max-w-2xl aspect-[16/10] rounded-3xl bg-white/35 border border-white/70 backdrop-blur-2xl p-8 flex flex-col items-center justify-center text-center shadow-2xl">
+                    <div class="w-16 h-16 rounded-2xl bg-white/80 border border-white flex items-center justify-center text-brand-dark mb-4 shadow-md">
                         <svg class="w-8 h-8 stroke-current fill-none" viewBox="0 0 24 24" stroke-width="1.5">
                             <rect x="3" y="3" width="18" height="18" rx="2" ry="2"/>
                             <circle cx="8.5" cy="8.5" r="1.5"/>
                             <polyline points="21 15 16 10 5 21"/>
                         </svg>
                     </div>
-                    <span class="font-mono text-xs text-brand-taupe uppercase tracking-widest mb-1">Project ${padNum(project.id)} • Image Slot ${slideNum} of 10</span>
-                    <h4 class="font-display font-bold text-xl text-brand-white mb-2">${project.title}</h4>
-                    <p class="text-xs text-brand-silver max-w-md leading-relaxed">
-                        Empty image slot ready for upload. Add your screenshot file path to <code class="px-1.5 py-0.5 rounded bg-brand-white/10 text-brand-taupe">images[${activeSlideIndex}]</code> inside <code class="px-1.5 py-0.5 rounded bg-brand-white/10 text-brand-taupe">PROJECTS_DATA</code>.
+                    <span class="font-mono text-xs text-brand-dark font-bold uppercase tracking-widest mb-1">Folder ${padNum(project.id)} • View ${slideNum}</span>
+                    <h4 class="font-display font-bold text-xl text-brand-dark mb-2">${project.title}</h4>
+                    <p class="text-xs text-brand-slate max-w-md leading-relaxed">
+                        No screenshots have been attached to this folder yet. Add image filenames inside <code class="px-1.5 py-0.5 rounded bg-white/70 text-brand-dark font-semibold">PROJECTS_DATA</code>.
                     </p>
                 </div>
             `;
         }
     }
 
+    // Render Right-Side Vertical Glass Thumbnail Dock (Only Active Project Views)
     function renderModalThumbnails() {
         const project = PROJECTS_DATA[activeProjectIndex];
+        const slides = getProjectSlides(project);
 
-        modalThumbsEl.innerHTML = project.images.map((imgSrc, idx) => {
+        modalThumbsEl.innerHTML = slides.map((imgSrc, idx) => {
             const isActive = idx === activeSlideIndex;
             const slideNum = padNum(idx + 1);
             const hasImg = imgSrc && imgSrc.trim() !== "";
 
             return `
                 <button onclick="selectSlide(${idx})" 
-                        class="relative shrink-0 w-24 h-16 rounded-xl overflow-hidden border-2 transition-all focus:outline-none ${isActive ? 'border-brand-taupe ring-2 ring-brand-taupe/30 scale-105' : 'border-brand-stone opacity-65 hover:opacity-100'}">
+                        class="relative shrink-0 w-20 h-14 md:w-24 md:h-16 rounded-xl overflow-hidden transition-all duration-300 focus:outline-none ${isActive ? 'ring-2 ring-white scale-105 shadow-xl opacity-100 border-2 border-brand-dark' : 'border border-white/60 opacity-60 hover:opacity-95 hover:scale-[1.02]'}">
                     ${hasImg ? `
-                        <img src="${imgSrc}" alt="Slide ${slideNum}" class="w-full h-full object-cover">
+                        <img src="${imgSrc}" alt="View ${slideNum}" class="w-full h-full object-cover">
                     ` : `
-                        <div class="w-full h-full bg-brand-ivory flex flex-col items-center justify-center text-brand-slate">
+                        <div class="w-full h-full bg-white/60 flex flex-col items-center justify-center text-brand-dark">
                             <span class="font-mono text-[10px] font-bold">${slideNum}</span>
-                            <span class="text-[8px] font-mono uppercase text-brand-grey">Empty</span>
                         </div>
                     `}
-                    <span class="absolute bottom-1 right-1 px-1 rounded bg-brand-dark/75 text-brand-white font-mono text-[9px]">${slideNum}</span>
+                    <span class="absolute bottom-1 right-1 px-1.5 py-0.5 rounded-md bg-brand-dark/80 backdrop-blur-sm text-brand-ivory font-mono text-[9px] font-bold">${slideNum}</span>
                 </button>
             `;
         }).join('');
@@ -537,13 +687,21 @@
         }
     }
 
+    // Keyboard Accessibility (Esc, Left/Right, Up/Down arrows)
     document.addEventListener('keydown', (e) => {
         if (modalEl.classList.contains('hidden')) return;
         if (e.key === 'Escape') closeProjectModal();
-        if (e.key === 'ArrowRight') changeSlide(1);
-        if (e.key === 'ArrowLeft') changeSlide(-1);
+        if (e.key === 'ArrowRight' || e.key === 'ArrowDown') {
+            e.preventDefault();
+            changeSlide(1);
+        }
+        if (e.key === 'ArrowLeft' || e.key === 'ArrowUp') {
+            e.preventDefault();
+            changeSlide(-1);
+        }
     });
 
+    // Scroll Reveal Observer
     function setupIntersectionObserver() {
         const observer = new IntersectionObserver((entries) => {
             entries.forEach(entry => {
@@ -559,6 +717,7 @@
         document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
     }
 
+    // Initialize Page
     document.addEventListener('DOMContentLoaded', () => {
         renderProjectGrid();
         setupIntersectionObserver();
